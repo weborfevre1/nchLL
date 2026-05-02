@@ -1,0 +1,152 @@
+{
+  "logo": {
+    "label": "Nimara",
+    "href": "/",
+    "image": "/images/nimara-logo.svg"
+  },
+  "mainNav": [
+    {
+      "label": "Pages",
+      "href": "#",
+      "children": [
+        {
+          "label": "Main Pages",
+          "children": [
+            { "label": "Home", "href": "/" }
+          ]
+        },
+        {
+          "label": "Checkouts",
+          "children": [
+            { "label": "Cart", "href": "/cart" },
+            { "label": "Empty Cart", "href": "/empty-cart" },
+            { "label": "Checkout (as Guest)", "href": "/checkout" },
+            { "label": "Checkout (Logged In)", "href": "/checkout-not-logged-in" },
+            { "label": "Review and Pay", "href": "/review-and-pay" },
+            { "label": "Order Confirmation", "href": "/order-confirmation" }
+          ]
+        },
+        {
+          "label": "Product Details",
+          "children": [
+            { "label": "Gallery Slider", "href": "/product-detail" }
+          ]
+        },
+        {
+          "label": "Listings",
+          "children": [
+            { "label": "Grid", "href": "/product-listing" }
+          ]
+        },
+        {
+          "label": "Authentication",
+          "children": [
+            { "label": "Log In", "href": "/login" },
+            { "label": "Create Account", "href": "/create-account" },
+            { "label": "Forgot Password", "href": "/forgot-password" },
+            { "label": "Checkout not Logged-In", "href": "/checkout-not-logged-in" },
+            { "label": "Order Checkup", "href": "/order-checkup" }
+          ]
+        },
+        {
+          "label": "Account",
+          "children": [
+            { "label": "Personal Info", "href": "/personal-info" },
+            { "label": "My Orders", "href": "/my-orders" },
+            { "label": "Order Details", "href": "/order-details" },
+            { "label": "Addresses", "href": "/addresses" }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Shop",
+      "href": "/product-listing"
+    }
+  ],
+  "rightNav": [
+    {
+      "label": "Search",
+      "icon": "Search",
+      "href": "#"
+    },
+    {
+      "label": "Favorites",
+      "icon": "Heart",
+      "href": "#",
+      "badge": 2
+    },
+    {
+      "label": "Cart",
+      "icon": "ShoppingCart",
+      "href": "#",
+      "badge": 3
+    }
+  ],
+  "userMenu": {
+    "avatar": "/images/avatar.jpg",
+    "name": "James Collins",
+    "email": "jamescollins@site.so",
+    "items": [
+      { "label": "Personal Info", "href": "/personal-info", "icon": "User" },
+      { "label": "My Orders", "href": "/my-orders", "icon": "ShoppingBag" },
+      { "label": "Order Details", "href": "/order-details", "icon": "FileText" },
+      { "label": "Addresses", "href": "/addresses", "icon": "MapPin" },
+      { "label": "Logout", "href": "/login", "icon": "LogOut" }
+    ]
+  },
+  "favorites": [
+    {
+      "id": "1",
+      "name": "Everyday Solid Black T-Shirt",
+      "price": 40,
+      "originalPrice": 60,
+      "image": "/images/photo-1627225925683-1da7021732ea.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Nike Air Force 1",
+      "price": 139,
+      "image": "/images/photo-1699595749116-33a4a869503c.jpg"
+    }
+  ],
+  "cart": {
+    "itemCount": 3,
+    "subtotal": 229,
+    "freeShippingThreshold": 50,
+    "items": [
+      {
+        "id": "1",
+        "name": "Nike Air Force 1",
+        "price": 149,
+        "image": "/images/photo-1699595749116-33a4a869503c.jpg",
+        "color": "White",
+        "size": "M",
+        "quantity": 1
+      },
+      {
+        "id": "2",
+        "name": "Camo Blend Jacket",
+        "price": 40,
+        "originalPrice": 60,
+        "image": "/images/photo-1708443683334-1e41c52f33ac.jpg",
+        "color": "Camo",
+        "size": "M",
+        "quantity": 1
+      },
+      {
+        "id": "3",
+        "name": "Mahabis Classic",
+        "price": 40,
+        "image": "/images/photo-1603218183500-7e1d62c3c679.jpg",
+        "color": "White",
+        "size": "M",
+        "quantity": 1
+      }
+    ]
+  }
+}

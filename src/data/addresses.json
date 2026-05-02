@@ -1,0 +1,52 @@
+{
+  "sidebar": {
+    "title": "My Account",
+    "items": [
+      { "label": "Personal Info", "href": "/personal-info", "icon": "User", "active": false },
+      { "label": "My Orders", "href": "/my-orders", "icon": "ShoppingBag", "active": false },
+      { "label": "Addresses", "href": "/addresses", "icon": "MapPin", "active": true },
+      { "divider": true },
+      { "label": "Logout", "href": "/login", "icon": "LogOut", "active": false }
+    ]
+  },
+  "pageContent": {
+    "title": "Addresses",
+    "addAddressButton": {
+      "label": "Add new address"
+    },
+    "addresses": [
+      {
+        "id": "1",
+        "label": "Home",
+        "isDefault": true,
+        "name": "James Collins",
+        "street": "123 Main Street, Apt 4B",
+        "city": "London",
+        "state": "Greater London",
+        "country": "United Kingdom",
+        "phone": "+44 20 7123 4567",
+        "actions": {
+          "edit": true,
+          "setAsDefault": false,
+          "remove": true
+        }
+      },
+      {
+        "id": "2",
+        "label": "Work",
+        "isDefault": false,
+        "name": "James Collins",
+        "street": "456 Business Park, Suite 100",
+        "city": "London",
+        "state": "Greater London",
+        "country": "United Kingdom",
+        "phone": "+44 20 7123 4568",
+        "actions": {
+          "edit": true,
+          "setAsDefault": true,
+          "remove": true
+        }
+      }
+    ]
+  }
+}
